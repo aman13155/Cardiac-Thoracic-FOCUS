@@ -1,0 +1,10 @@
+True CTR: mean=0.234 sd=0.034. No-skill baseline MAE (leave-one-out mean) = 0.0259
+
+model         ens MAE   ens r  calib MAE  cardiac area err  thorax area err  AUC top-25%       AUC 95% CI
+unet           0.0397   0.503     0.0231             11.0%             6.3%        0.830      [0.70,0.94]
+unet_w         0.0359   0.488     0.0231             10.9%             6.1%        0.846      [0.72,0.94]
+attn_unet      0.0372   0.474     0.0238             11.4%             5.7%        0.790      [0.64,0.92]
+attn_unet_w    0.0410   0.440     0.0244             12.8%             6.9%        0.811      [0.67,0.93]
+fcn            0.0250   0.566     0.0217              7.6%             5.1%        0.840      [0.71,0.94]
+
+Read it as: a model has CTR skill only if 'ens MAE' and 'calib MAE' are clearly below the baseline, and the AUC interval stays above 0.5 (0.5 = guessing).

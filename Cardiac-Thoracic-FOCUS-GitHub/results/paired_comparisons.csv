@@ -1,0 +1,15 @@
+model_A,model_B,class,mean_difference_A_minus_B,ci95_low,ci95_high,wilcoxon_p_unadjusted
+attn_unet,unet,cardiac,0.009,-0.001,0.0215,0.1074
+attn_unet,unet,thorax,0.002,-0.002,0.0061,0.175
+attn_unet_w,unet_w,cardiac,-0.0163,-0.0246,-0.0086,0.0
+attn_unet_w,unet_w,thorax,-0.0083,-0.0149,-0.003,0.0015
+fcn,unet,cardiac,0.0388,0.0182,0.0636,0.0
+fcn,unet,thorax,0.0211,0.0106,0.0322,0.0
+fcn,attn_unet,cardiac,0.0298,0.0124,0.055,0.0
+fcn,attn_unet,thorax,0.0191,0.0088,0.0307,0.0
+fcn,unet_w,cardiac,0.0197,0.0095,0.0321,0.0001
+fcn,unet_w,thorax,0.0212,0.0101,0.0339,0.0
+fcn,attn_unet_w,cardiac,0.036,0.0236,0.0494,0.0
+fcn,attn_unet_w,thorax,0.0296,0.019,0.0432,0.0
+unet_w,unet,cardiac,0.019,0.0051,0.0367,0.0372
+unet_w,unet,thorax,-0.0001,-0.0053,0.0046,0.7304
