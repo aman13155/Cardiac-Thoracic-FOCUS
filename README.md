@@ -123,13 +123,3 @@ model's mask-based CTR MAE is above 0.0259.
   and date of each experiment before publication.
 - Use the exact imaging modality and anatomical terminology supported by the dataset.
 - Check dataset redistribution rights and any required ethics/consent statements.
-
-## Citation
-
-Add the official FOCUS dataset citation and any relevant method citations here after verifying
-the dataset documentation and publication details.
-
-## License
-
-A licence has not been selected. Choose one only after checking ownership and redistribution
-permissions for the code and dataset.
